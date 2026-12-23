@@ -22,8 +22,8 @@ const SLOTS = [
     startHourIST: Number(process.env.STICKMAN_START_HOUR_IST ?? 15),
     startMinIST: Number(process.env.STICKMAN_START_MIN_IST ?? 0),
     publishTimeIST: "18:00",
-    pageName: "sticky man afreed",
-    pageId: "61597837593684",
+    pageName: "afreedtoos",
+    pageId: "61598186361397",
     withoutThumbnail: true,
   },
 ];
